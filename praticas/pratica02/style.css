@@ -1,0 +1,174 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#000;
+  color:#fff;
+  padding:15px;
+}
+
+.logo{
+  background:#c00000;
+  color:white;
+  padding:10px;
+  font-weight:bold;
+}
+
+.cart{
+  font-size:25px;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  background:#111;
+  padding:10px;
+}
+
+.nav-links{
+  display:flex;
+  gap:10px;
+}
+
+.nav-item{
+  width:80px;
+  height:25px;
+  background:#c00000;
+}
+
+.nav-right-item{
+  width:120px;
+  height:25px;
+  background:#c00000;
+}
+
+/* CARROSSEL */
+.carousel-section{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:#1a1a1a;
+  color:white;
+  padding:20px;
+}
+
+.carousel-banner{
+  flex:1;
+  text-align:center;
+}
+
+.arrow{
+  font-size:25px;
+  cursor:pointer;
+  color:#ff0000;
+}
+
+/* PRODUTOS */
+.products-container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:30px;
+  padding:30px;
+  background:#0a0a0a;
+}
+
+.card{
+  width:300px; /* largura maior para caber 3 por linha */
+  background:#111;
+  border:1px solid #ff0000;
+  border-radius:10px;
+  padding:15px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+  color:white;
+}
+
+.card img{
+  width:120px;
+  height:120px;
+  object-fit:contain;
+}
+
+.card-desc{
+  font-weight:bold;
+}
+
+/* BOTÕES */
+.btn{
+  width:100%;
+  padding:8px;
+  border:none;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.btn-cart{
+  background:#ff0000;
+  color:white;
+}
+
+.btn-buy{
+  background:black;
+  color:#ff0000;
+  border:1px solid #ff0000;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  background:#000;
+  color:#fff;
+  padding:15px;
+}
+
+.old-price{
+  text-decoration: line-through;
+  color:#888;
+  font-size:14px;
+}
+
+.price{
+  color:#ff0000;
+  font-size:20px;
+  font-weight:bold;
+}
+.footer{
+  background:black;
+  color:white;
+  padding:30px 20px;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-around;
+  flex-wrap:wrap;
+  margin-bottom:20px;
+}
+
+.footer-section{
+  max-width:250px;
+}
+
+.footer-section h3{
+  color:red;
+  margin-bottom:10px;
+}
+
+.footer-copy{
+  text-align:center;
+  border-top:1px solid red;
+  padding-top:10px;
+  font-size:14px;
+}
